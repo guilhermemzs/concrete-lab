@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+.pytest_cache/
+.venv/
+*.joblib
+*.zip
+dist/
+
+.env
+.env.*
+.vercel/
+.release/
+*.log
+*.pyc
+.DS_Store
